@@ -1,0 +1,136 @@
+.license-card {
+  background-color: #ffffff;
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  box-shadow: 0 10px 30px -12px rgba(15, 118, 79, 0.1),
+    0 2px 8px rgba(17, 28, 23, 0.03);
+  overflow: hidden;
+}
+
+.license-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--color-border);
+  background-color: #fbfefd;
+}
+
+.license-card__title-group {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.license-card__icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background-color: var(--color-primary-soft);
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary-border);
+}
+
+.license-card__icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.license-card__heading {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  letter-spacing: -0.01em;
+}
+
+.license-card__subtext {
+  margin-top: 2px;
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+}
+
+.license-card__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background-color: var(--color-primary);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.license-card__list {
+  margin: 0;
+}
+
+.license-card__row {
+  display: grid;
+  grid-template-columns: minmax(220px, 340px) minmax(0, 1fr);
+  align-items: start;
+  gap: 16px;
+  padding: 16px 24px;
+  border-bottom: 1px solid #eef4f0;
+  transition: background-color var(--transition-fast);
+}
+
+.license-card__row:last-child {
+  border-bottom: none;
+}
+
+.license-card__row:hover {
+  background-color: #fafdfc;
+}
+
+.license-card__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.license-card__row-icon {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  color: var(--color-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.license-card__row-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.license-card__value {
+  margin: 0;
+  font-size: 0.9125rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  line-height: 1.55;
+  word-break: break-word;
+}
+
+@media (max-width: 720px) {
+  .license-card__header {
+    padding: 18px 16px;
+  }
+
+  .license-card__row {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    padding: 14px 16px;
+  }
+}

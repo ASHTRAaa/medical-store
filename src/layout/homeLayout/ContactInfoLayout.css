@@ -1,0 +1,33 @@
+.contact-info-layout {
+  width: 100%;
+  background-color: var(--color-bg);
+}
+
+.contact-info-layout__container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 56px 24px 72px;
+}
+
+.contact-info-layout__header {
+  margin-bottom: 24px;
+}
+
+.contact-info-layout__title {
+  font-size: clamp(1.5rem, 2.5vw, 1.875rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--color-text-primary);
+}
+
+.contact-info-layout__subtitle {
+  margin-top: 6px;
+  font-size: 0.95rem;
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 720px) {
+  .contact-info-layout__container {
+    padding: 40px 16px 52px;
+  }
+}

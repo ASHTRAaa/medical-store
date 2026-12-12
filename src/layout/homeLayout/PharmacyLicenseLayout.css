@@ -1,0 +1,72 @@
+.pharmacy-license-layout {
+  width: 100%;
+  background-color: var(--color-bg);
+}
+
+.pharmacy-license-layout__container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 56px 24px 72px;
+}
+
+.pharmacy-license-layout__header {
+  margin-bottom: 24px;
+}
+
+.pharmacy-license-layout__title {
+  font-size: clamp(1.5rem, 2.5vw, 1.875rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--color-text-primary);
+}
+
+.pharmacy-license-layout__subtitle {
+  margin-top: 6px;
+  font-size: 0.95rem;
+  color: var(--color-text-secondary);
+}
+
+.pharmacy-license-layout__footer {
+  margin-top: 16px;
+}
+
+.pharmacy-license-layout__more-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 0;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid transparent;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-primary);
+  transition: color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.pharmacy-license-layout__more-link:hover {
+  color: var(--color-primary-hover);
+  border-bottom-color: var(--color-primary-hover);
+}
+
+.pharmacy-license-layout__more-link:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.pharmacy-license-layout__more-arrow {
+  display: inline-block;
+  transition: transform var(--transition-fast);
+}
+
+.pharmacy-license-layout__more-link:hover .pharmacy-license-layout__more-arrow {
+  transform: translateX(3px);
+}
+
+@media (max-width: 720px) {
+  .pharmacy-license-layout__container {
+    padding: 40px 16px 52px;
+  }
+}

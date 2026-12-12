@@ -1,0 +1,48 @@
+.pharmacists-layout {
+  width: 100%;
+  background-color: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.pharmacists-layout__container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 56px 24px 72px;
+}
+
+.pharmacists-layout__header {
+  margin-bottom: 28px;
+}
+
+.pharmacists-layout__title {
+  font-size: clamp(1.5rem, 2.5vw, 1.875rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  color: var(--color-text-primary);
+  max-width: 640px;
+}
+
+.pharmacists-layout__subtitle {
+  margin-top: 8px;
+  font-size: 0.95rem;
+  color: var(--color-text-secondary);
+}
+
+.pharmacists-layout__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 390px));
+  gap: 24px;
+  align-items: stretch;
+}
+
+@media (max-width: 720px) {
+  .pharmacists-layout__container {
+    padding: 40px 16px 52px;
+  }
+
+  .pharmacists-layout__grid {
+    grid-template-columns: 1fr;
+  }
+}
